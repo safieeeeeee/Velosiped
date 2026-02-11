@@ -1,0 +1,196 @@
+﻿<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Veloremont — мастерская по ремонту велосипедов</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&family=Russo+One&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <!-- Шапка с навигацией -->
+  <header class="site-header" id="top">
+    <div class="container header__inner">
+      <a class="logo" href="#top" aria-label="Veloremont">Veloremont</a>
+      <nav class="nav" aria-label="Главное меню">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#hero">Главная</a></li>
+          <li><a class="nav__link" href="#services">Услуги</a></li>
+          <li><a class="nav__link" href="#about">О нас</a></li>
+          <li><a class="nav__link" href="#contacts">Контакты</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn--ghost" href="#contacts">Записаться</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="container hero__content">
+        <p class="hero__label">Мастерская полного цикла</p>
+        <h1>Veloremont — быстрый и честный ремонт вашего велосипеда</h1>
+        <p>
+          Диагностика за 15 минут, аккуратная сборка и гарантия на работы. Настраиваем
+          городские, горные и шоссейные велосипеды.
+        </p>
+        <div class="hero__actions">
+          <a class="btn" href="#services">Выбрать услугу</a>
+          <a class="btn btn--outline" href="#about">Узнать о мастерской</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section" id="services">
+      <div class="container">
+        <header class="section__header">
+          <h2>Наши услуги</h2>
+          <p>Подберем решение под любой стиль катания и бюджет.</p>
+        </header>
+        <div class="services__grid">
+          <article class="service-card">
+            <div class="service-card__icon">🛠️</div>
+            <h3>Экспресс-диагностика</h3>
+            <p>Проверяем узлы, геометрию и безопасность перед выдачей.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-card__icon">⚙️</div>
+            <h3>Тонкая настройка</h3>
+            <p>Регулируем переключатели, тормоза и выравниваем колеса.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-card__icon">🧼</div>
+            <h3>Комплексное обслуживание</h3>
+            <p>Мойка, смазка, протяжка резьб, проверка всех узлов.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-card__icon">🔧</div>
+            <h3>Сборка и апгрейд</h3>
+            <p>Помогаем выбрать комплектующие и устанавливаем их.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-card__icon">🚲</div>
+            <h3>Подготовка к сезону</h3>
+            <p>Настраиваем велосипед перед поездками и соревнованиями.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-card__icon">📦</div>
+            <h3>Срочный ремонт</h3>
+            <p>Чиним проколы и заменяем расходники в день обращения.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+      <div class="container about">
+        <div class="about__content">
+          <h2>О мастерской</h2>
+          <p>
+            Veloremont — небольшая команда механиков, которые живут велосипедами. Мы
+            работаем честно: согласовываем стоимость до ремонта и всегда показываем
+            замененные детали.
+          </p>
+          <ul class="about__list">
+            <li>Опыт мастеров — от 6 лет</li>
+            <li>Гарантия на работы до 6 месяцев</li>
+            <li>Запись онлайн и в мессенджерах</li>
+          </ul>
+        </div>
+        <div class="about__stats">
+          <div class="stat">
+            <span class="stat__value">800+</span>
+            <span class="stat__label">ремонтов в год</span>
+          </div>
+          <div class="stat">
+            <span class="stat__value">24 часа</span>
+            <span class="stat__label">средний срок</span>
+          </div>
+          <div class="stat">
+            <span class="stat__value">98%</span>
+            <span class="stat__label">довольных клиентов</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section" id="faq">
+      <div class="container">
+        <header class="section__header">
+          <h2>Частые вопросы</h2>
+          <p>Отвечаем сразу, чтобы вы быстрее приняли решение.</p>
+        </header>
+        <div class="faq">
+          <details class="faq__item">
+            <summary>Нужно ли записываться заранее?</summary>
+            <div class="faq__content">
+              <p>Да, запись помогает избежать ожидания. Срочные работы можем принять в день обращения.</p>
+            </div>
+          </details>
+          <details class="faq__item">
+            <summary>Сколько длится ремонт?</summary>
+            <div class="faq__content">
+              <p>Диагностика занимает до 15 минут, большинство работ — в течение 1-2 дней.</p>
+            </div>
+          </details>
+          <details class="faq__item">
+            <summary>Есть ли гарантия?</summary>
+            <div class="faq__content">
+              <p>Да, на все услуги действует гарантия до 6 месяцев, в зависимости от типа работ.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacts Section -->
+    <section class="section" id="contacts">
+      <div class="container contacts">
+        <div>
+          <h2>Контакты</h2>
+          <p>Город: Москва, ул. Велосипедная, 12</p>
+          <p>Телефон: +7 (999) 123-45-67</p>
+          <p>Часы работы: ежедневно 09:00–20:00</p>
+        </div>
+        <div class="contacts__card">
+          <h3>Быстрая запись</h3>
+          <p>Оставьте заявку, и мы ответим в течение часа.</p>
+          <a class="btn" href="mailto:hello@veloremont.ru">Написать</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer__top">
+      <div>
+        <h3>Veloremont</h3>
+        <p>Ремонт и обслуживание велосипедов любой сложности.</p>
+      </div>
+      <div>
+        <h3>Связаться</h3>
+        <p>hello@veloremont.ru</p>
+        <p>+7 (999) 123-45-67</p>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container">
+        <p>© 2026 Veloremont. Все права защищены.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
